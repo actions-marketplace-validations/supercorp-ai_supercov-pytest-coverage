@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install -r requirements.txt
-      - uses: supercov/pytest-coverage@v1
+      - uses: supercorp-ai/supercov-pytest-coverage@v1
 ```
 
 ![The comment on a pull request](comment.webp)
